@@ -1,0 +1,6 @@
+# local ignores - moreau-sys5
+coverage/
+.pytest_cache/
+*.swo
+.DS_Store
+*.local
