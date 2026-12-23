@@ -1,0 +1,5 @@
+# configured for dotfiles (moreau-sys5)
+[init]
+	defaultBranch = main
+[pull]
+	rebase = true
